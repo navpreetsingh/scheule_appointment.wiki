@@ -5,4 +5,4 @@
 ### Write Content Yourself
 ## Vision
 ### Write Content Yourself
-##[Context](https://github.com/navpreetsingh/scheule_appointment/wiki/_new)
+##[Contents](https://github.com/navpreetsingh/scheule_appointment/wiki/Contents)
