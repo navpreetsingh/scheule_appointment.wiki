@@ -1,0 +1,4 @@
+# CONTENTS
+1. [Talking Jarvis] <http://responsivevoice.org/>
+2. [Speech To Text] <https://developers.google.com/web/updates/2013/01/Voice-Driven-Web-Apps-Introduction-to-the-Web-Speech-API?hl=en?
+3. [Save Dictionary] 
